@@ -36,7 +36,8 @@ module.exports = {
 ---
 원래 tailwindcss는 여기까지만 해도 설정이 완료 되지만, 웹팩에서 사용할 경우 추가적인 세팅이 필요하다.
 
-### 4. webpack & loader 설치 (이미 있는 것은 할 필요없음, 우리 프로젝트의 경우 프로젝트 세팅을 할 때 css loader, style loader는 설정해 뒀는데 postcss는 없었다.
+### 4. webpack & loader 설치 
+(이미 있는 것은 설치 및 config 할 필요 없음, 우리 프로젝트의 경우 프로젝트 세팅을 할 때 css loader, style loader는 했는데 postcss가 없어서 tailwind가 먹히지 않았다.
 `npm i -D webpack webpack-cli webpack-dev-server style-loader css-loader postcss postcss-loader postcss-preset-env`
 
 ### 5. root/webpack.config.js의 module > rules css 부분에 use 추가하기
