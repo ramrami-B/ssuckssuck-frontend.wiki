@@ -1,1 +1,1 @@
-Welcome to the ssuckssuck-frontend wiki!
+### 프로젝트를 진행 하면서 궁금증을 해결 하거나 궁금한 내용들 정리
