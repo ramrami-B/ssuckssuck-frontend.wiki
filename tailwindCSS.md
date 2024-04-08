@@ -59,6 +59,8 @@ module.exports = {
 
 설치 및 세팅 끝!
 
+# tailwind directives의 의미
+https://tailwindcss.com/docs/functions-and-directives#tailwind
 
 ## 🎨 References
 
